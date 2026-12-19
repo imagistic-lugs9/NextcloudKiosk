@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  This lets the WebView trust certificates you've manually installed as a
+  "user" CA on this phone -- which is exactly what you did earlier with
+  Caddy's root.crt. Without this block, Android apps ignore user-installed
+  CAs by default (Android N+ behavior) and your self-signed cert would fail
+  inside the app even though it works fine in the browser.
+-->
+<network-security-config>
+    <base-config>
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

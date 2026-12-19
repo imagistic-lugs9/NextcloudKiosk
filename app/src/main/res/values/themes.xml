@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.NextcloudKiosk" parent="Theme.AppCompat.DayNight.NoActionBar" />
+
+    <style name="Theme.NextcloudKiosk.Fullscreen" parent="Theme.NextcloudKiosk">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>
